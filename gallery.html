@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Our gallery</title>
+<style>
+header{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 30px 8% ;
+    backdrop-filter: var(--gold);
+    justify-content: first baseline;
+ }
+ .logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+ }
+.logo-icon{
+    background: #606672;
+    padding: 5px;
+    border-radius: 360px;
+    font-size: 8px;
+}
+.logo h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+nav{
+    display: flex;
+    gap: 35px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+nav a:hover{
+    color:rgba(1, 61, 81, 0.473);
+}
+
+    
+:root {
+    --black: rgb(31, 24, 13);
+    --dark: #111111;
+    --gold: #885b14;
+    --light-gold: #e8ce94;
+    --white: #f5f1e9;
+    --muted: #999;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: url(
+        0.avif
+    );
+    background-size: cover;
+    color: var(--white);
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* GALLERY SECTION */
+.gallery-section {
+    padding: 30px 8% 6px;
+    position: absolute;top: 200px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 250px;
+    gap: 22px;
+    font-kerning: auto;
+}
+
+.artwork {
+    position: relative;
+    overflow: hidden;
+    background: #171717;
+    border: 1px solid rgba(201,164,92,.15);
+}
+
+/* AMAFOTO MAREMARE (522px) */
+.artwork:nth-child(1),
+.artwork:nth-child(3),
+.artwork:nth-child(4),
+.artwork:nth-child(6),
+.artwork:nth-child(10)
+
+ {
+    grid-row: span 2;
+}
+
+/* AMAFOTO MAGUFI (250px) */
+.artwork:nth-child(2),
+.artwork:nth-child(8),
+.artwork:nth-child(5),
+.artwork:nth-child(7),
+.artwork:nth-child(9),
+.artwork:nth-child(11) {
+    grid-row: span 1;
+}
+
+.artwork img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .8s cubic-bezier(.2,.8,.2,1), filter .5s;
+}
+
+.artwork:hover img {
+    transform: scale(1.12);
+    filter: brightness(.65);
+}
+
+/* IMAGE OVERLAY (AMAGAMBO AZA IYO UKOZE KU IFOTO) */
+.art-info {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    background: linear-gradient(transparent 35%, rgba(0,0,0,.85));
+    opacity: 0;
+    transition: .5s;
+}
+
+.artwork:hover .art-info {
+    opacity: 1;
+}
+
+.art-info button{
+    color: var(--gold);
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    border-radius: 12px;
+    background-color: #090903;
+    
+}
+
+.art-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 29px;
+    font-weight: 500;
+}
+
+.art-info p {
+    color: #ccc;
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+/* KUGIRA NGO BIGARAGARE NEZA KURI TELEFONI */
+@media (max-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+span{
+    color: #885b14;
+}
+h1{
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-size: 25px;
+text-align: center;
+}
+.footer-bottom {
+    max-width: 1200px;
+    margin: 45px auto 0;
+    border-top: 1px solid #d5ab14;
+    padding-top: 22px;
+    color: #090903;
+    font-size: 13px;
+    
+}
+</style>
+<body>
+<header>
+<div class="logo">
+<div class="logo-icon"><img src="pyt 8.jpg" style="height: 150px; width: 150px; border-radius: 360px;"></div>
+</div>
+<h2>RWANDAN MOUNTAIN <br>
+     PRODUCTS LTD</h2>
+<nav>
+    <a href="APPLICATION HOME.html">HOME</a>
+<!--<a href="log in 1.html">LOG IN</a>-->
+<a href="ABOUT US.HTML">ABOUT US</a>
+
+   
+            <a href="gallery.html"> GALLERY</a>
+    
+</nav>
+</header> 
+
+
+<section>
+<div class="gallery-section">
+    <p>
+  <h1>This a <span>sample</span> of our resources there more many</h1>
+</p>
+<br> <br>
+    <div class="gallery">
+        
+        <div class="artwork">
+            <img src="pty 9.jpg" alt="Coffee">
+            <div class="art-info">
+               <button>BUY NOW 20$ </button>
+                <h3>Coffee Art</h3>
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+
+        <div class="artwork">
+            <img src="pyt 8.jpg" alt="Artwork 2">
+            <div class="art-info">
+                <button>BUY NOW 25$</button>
+                <h3>Artwork of our coffe</h3>
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+
+        <div class="artwork">
+            <img src="POP.jpg" alt="Pop Art">
+            <div class="art-info">
+                <span>PRINCE ART</span>
+                <h3>Pop Art</h3>
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+
+        <div class="artwork">
+            <img src="1.jpg" alt="This is our Rwanda">
+            <div class="art-info">
+                <span>PRINCE ART</span>
+                <h3>Rwanda Beauty </h3>
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+
+        <div class="artwork">
+            <img src="2.jpg" alt="This is our Rwanda">
+            <div class="art-info">
+                <span>PRINCE ART</span>
+                <h3>Rwanda Beauty now</h3>
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+        <aside>
+        <div class="artwork">
+            <img src="3.jpg" alt="This is our Rwanda">
+            <div class="art-info">
+                <span>PRINCE ART</span>
+                <h3>Rwanda Beauty 2027</h3>
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+        </aside>
+
+        <div class="artwork">
+            <img src="6.png" alt="This is our Rwanda">
+            <div class="art-info">
+                <span>PRINCE ART</span>
+                <h3>Rwanda Beauty 2026</h3>
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+
+        <div class="artwork">
+            <img src="8.png" alt="This is our Rwanda">
+            <div class="art-info">
+                <span>PRINCE ART</span>
+                <h3>Rwandan plantations</h3>
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+
+        <div class="artwork">
+            <img src="19.jpg" alt="This is our Rwanda">
+            <div class="art-info">
+                <span>PRINCE ART</span>
+                <h3>Rwanda Beauty </h3>
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+         <div class="artwork">
+            <img src="0.avif" alt="Pop Art">
+            <div class="art-info">
+                <span>PRINCE ART</span>
+               
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+         <div class="artwork">
+            <img src="00.jpg" alt="Pop Art">
+            <div class="art-info">
+                <span>PRINCE ART</span>
+                
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+         <div class="artwork">
+            <img src="000.jpg" alt="Pop Art">
+            <div class="art-info">
+                <span>PRINCE ART</span>
+               
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+          <div class="artwork">
+            <img src="0000.jpg" alt="Pop Art">
+            <div class="art-info">
+                <span>PRINCE ART</span>
+               
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+           <div class="artwork">
+            <img src="00000.jpg" alt="Pop Art">
+            <div class="art-info">
+                <span>PRINCE ART</span>
+               
+                <p>This is our Rwanda</p>
+            </div>
+        </div>
+        
+    </div>
+    <footer>
+   <div class="footer-bottom">
+        <p>
+            &copy; 2026 Rwanda Mountain Products. All Rights Reserved.
+        </p>
+   </div>
+</footer>
+    </body>
+    </html>
